@@ -1,0 +1,8 @@
+numpy>=1.24
+python-dotenv>=1.0
+torch>=2.0
+cryptography>=41.0
+
+# Optional (plots)
+matplotlib>=3.8
+
