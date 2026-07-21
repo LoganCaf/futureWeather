@@ -1,7 +1,7 @@
-requests==2.32.3
+requests==2.33.0
 python-dateutil==2.9.0.post0
-cryptography==44.0.2
-urllib3==2.3.0
-python-dotenv==1.0.1
+cryptography==48.0.1
+urllib3==2.7.0
+python-dotenv==1.2.2
 websockets==14.1
 datetime==5.5
