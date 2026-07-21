@@ -668,6 +668,8 @@ def train_agent(
                     history=history,
                 )
 
+    return agent
+
 
 def evaluate_agent(
     agent: MarketRLAgent,
